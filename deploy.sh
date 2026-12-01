@@ -4,7 +4,7 @@
 set -euo pipefail
 
 # ---- EDIT THIS ----
-REPO_URL="https://github.com/YOUR-USERNAME/portfolio-site.git"
+REPO_URL="https://github.com/KharoPT/portfolio-site.git"
 BRANCH="main"
 # -------------------
 SITE_NAME="portfolio"
